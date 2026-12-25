@@ -39,7 +39,7 @@ jobs:
 
       - name: Mint repository-scoped GitHub App token
         id: app-token
-        uses: actions/create-github-app-token@v3.4.0
+        uses: actions/create-github-app-token@v3.5.0
         with:
           client-id: ${{ vars.CHALLENGE_APP_CLIENT_ID }}
           private-key: ${{ secrets.CHALLENGE_APP_PRIVATE_KEY }}
